@@ -1,0 +1,65 @@
+NERDS Proto 0.20.0 for Windows x64 (x86_64-pc-windows-msvc): figcraft, figcraft-cli
+==> cargo build (x86_64-pc-windows-msvc)
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `figcraft-tools`[0m
+  [1m[96m--> [0mCargo.toml:32:1
+   [1m[96m|[0m
+[1m[96m32[0m [1m[96m|[0m figcraft-tools = { path = "crates/tools" }
+   [1m[96m|[0m [1m[93m^^^^^^^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_dependencies` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the workspace dependency `figcraft-tools`
+[1m[93mwarning[0m[1m[97m: unused field `repository` in `workspace.package`[0m
+  [1m[96m--> [0mCargo.toml:13:1
+   [1m[96m|[0m
+[1m[96m13[0m [1m[96m|[0m repository = "https://github.com/storytold/figcraft"
+   [1m[96m|[0m [1m[93m^^^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_package_fields` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the field `workspace.package.repository`
+[1m[93mwarning[0m: workspace (manifest) generated 2 warnings
+[1m[92m    Updating[0m crates.io index
+[1m[93mwarning[0m: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2)` was not used in the crate graph
+[1m[96mhelp[0m: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+[1m[92m   Compiling[0m figcraft-color v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\color)
+[1m[92m   Compiling[0m figcraft-geom v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\geom)
+[1m[92m   Compiling[0m figcraft-text v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\text)
+[1m[92m   Compiling[0m figcraft-ui-egui v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\ui-egui)
+[1m[92m   Compiling[0m figcraft-doc v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\doc)
+[1m[92m   Compiling[0m figcraft-plugin v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\plugin)
+[1m[92m   Compiling[0m figcraft-cli v0.20.0 (D:\a\nerds-proto\nerds-proto\apps\figcraft-cli)
+[1m[92m   Compiling[0m figcraft v0.20.0 (D:\a\nerds-proto\nerds-proto\apps\figcraft)
+[1m[92m   Compiling[0m figcraft-pathops v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\pathops)
+[1m[92m   Compiling[0m figcraft-layout v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\layout)
+[1m[92m   Compiling[0m figcraft-format v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\format)
+[1m[92m   Compiling[0m figcraft-render v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\render)
+[1m[92m   Compiling[0m figcraft-pdf v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\pdf)
+[1m[92m   Compiling[0m figcraft-svg v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\svg)
+[1m[92m   Compiling[0m figcraft-vectordrawable v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\vectordrawable)
+[1m[92m   Compiling[0m figcraft-collab v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\collab)
+[1m[92m   Compiling[0m figcraft-engine v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\engine)
+[1m[92m   Compiling[0m figcraft-collab-net v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\collab-net)
+[1m[92m   Compiling[0m figcraft-mcp v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\mcp)
+[1m[92m   Compiling[0m figcraft-agent v0.20.0 (D:\a\nerds-proto\nerds-proto\crates\agent)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 22m 52s
+ok figcraft.exe: x64, PE subsystem 2
+ok figcraft-cli.exe: x64, PE subsystem 3
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-proto\nerds-proto\target\windows-package\x64\figcraft.exe, D:\a\nerds-proto\nerds-proto\target\windows-package\x64\figcraft-cli.exe
+Windows shortcut icon references ok
+==> wix build
+==> MSI shortcut icon validation (ICE50)
+PASS FigCraft: 24 scope cases, folder preservation, action sequencing and registry contract. No installation performed.
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-proto\nerds-proto\dist\release\figcraft-0.20.0-windows-x64.msi
+==> figcraft-cli.exe --version
+figcraft-cli 0.20.0
+
+[32;1mName                                    [0m[32;1m    Length[0m
+[32;1m----                                    [0m [32;1m   ------[0m
+figcraft-0.20.0-windows-x64.msi          101040128
+figcraft-0.20.0-windows-x64-portable.zip 127728561
+
