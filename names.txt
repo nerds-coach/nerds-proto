@@ -1,0 +1,211 @@
+NERDS names: 198 changes, 11 kept, 0 warnings
+
+rust  apps/figcraft-cli/src/files.rs:476  "{out} wasn't written: {images_left_out} of its images weren't loaded (together they pass w" -> "{out} wasn't written: {images_left_out} of its images weren't loaded (together they pass w"
+rust  apps/figcraft-cli/src/lib.rs:225  'figcraft-cli: `mcp --attach` is deprecated and goes in a future release: `figcraft-cli mcp' -> 'figcraft-cli: `mcp --attach` is deprecated and goes in a future release: `figcraft-cli mcp'
+rust  apps/figcraft-cli/src/lib.rs:227  "can't reach the FigCraft app at {addr}: {e} (start it with `figcraft --control PORT`)" -> "can't reach the NERDS Proto app at {addr}: {e} (start it with `figcraft --control PORT`)"
+rust  apps/figcraft-cli/src/live.rs:29  'FigCraft' -> 'NERDS Proto'
+kept  apps/figcraft-cli/src/live.rs:31  const SETTINGS_ID: &str = "FigCraft";
+rust  apps/figcraft-cli/src/live.rs:188  "can't reach the FigCraft window at {}: {e}" -> "can't reach the NERDS Proto window at {}: {e}"
+rust  apps/figcraft-cli/src/live.rs:192  "can't reach the FigCraft window at {}: {e}" -> "can't reach the NERDS Proto window at {}: {e}"
+rust  apps/figcraft-cli/src/live.rs:231  'the open FigCraft window while agents may use it, otherwise headless' -> 'the open NERDS Proto window while agents may use it, otherwise headless'
+rust  apps/figcraft-server/src/cli.rs:25  "\\\nfigcraft-server: FigCraft's collaboration server (files, share links, live sessions)\n\nUs" -> "\\\nfigcraft-server: NERDS Proto's collaboration server (files, share links, live sessions)\n"
+rust  apps/figcraft-server/src/cli.rs:415  'Publish to this address (in FigCraft: File > Publish to server…):' -> 'Publish to this address (in NERDS Proto: File > Publish to server…):'
+rust  apps/figcraft-server/src/cli.rs:506  'No files yet (publish one from FigCraft: File > Publish to server…).\\n' -> 'No files yet (publish one from NERDS Proto: File > Publish to server…).\\n'
+rust  apps/figcraft-server/src/store/backend.rs:153  'wrong server key (this server is open to the public: publish without a key, with an up-to-' -> 'wrong server key (this server is open to the public: publish without a key, with an up-to-'
+rust  apps/figcraft/build.rs:58  'FigCraft Nightly' -> 'NERDS Proto Nightly'
+rust  apps/figcraft/build.rs:58  'FigCraft' -> 'NERDS Proto'
+rust  apps/figcraft/build.rs:59  'FigCraft Nightly interface design and prototyping' -> 'NERDS Proto Nightly interface design and prototyping'
+rust  apps/figcraft/build.rs:59  'FigCraft' -> 'NERDS Proto'
+rust  apps/figcraft/build.rs:60  'ArtCraft' -> 'NERDS Craft'
+rust  apps/figcraft/src/agents.rs:33  'FigCraft' -> 'NERDS Proto'
+rust  apps/figcraft/src/control_server.rs:97  'the FigCraft window closed before answering' -> 'the NERDS Proto window closed before answering'
+rust  apps/figcraft/src/control_server.rs:102  'timed out waiting for the UI: screenshots and input need the FigCraft window on screen (is' -> 'timed out waiting for the UI: screenshots and input need the NERDS Proto window on screen '
+rust  apps/figcraft/src/control_server.rs:427  'this FigCraft control channel needs its token: send `\\"token\\"` with the first request, re' -> 'this NERDS Proto control channel needs its token: send `\\"token\\"` with the first request,'
+rust  apps/figcraft/src/main.rs:300  'FigCraft launch profile: {error}' -> 'NERDS Proto launch profile: {error}'
+rust  apps/figcraft/src/main.rs:303  'FigCraft launch profile: {error}' -> 'NERDS Proto launch profile: {error}'
+rust  apps/figcraft/src/main.rs:306  'FigCraft Nightly' -> 'NERDS Proto Nightly'
+rust  apps/figcraft/src/main.rs:347  'FigCraft {}' -> 'NERDS Proto {}'
+rust  apps/figcraft/src/main.rs:356  'FigCraft {}' -> 'NERDS Proto {}'
+rust  apps/figcraft/src/main.rs:421  'FigCraft {}{}' -> 'NERDS Proto {}{}'
+rust  apps/figcraft/src/main.rs:430  'FigCraft: unknown option {flag}\\nUsage: figcraft [--control PORT] [--automation-read-root ' -> 'NERDS Proto: unknown option {flag}\\nUsage: figcraft [--control PORT] [--automation-read-ro'
+rust  apps/figcraft/src/main.rs:437  'FigCraft: {e}' -> 'NERDS Proto: {e}'
+rust  apps/figcraft/src/main.rs:586  'FigCraft control server listening on 127.0.0.1:{}' -> 'NERDS Proto control server listening on 127.0.0.1:{}'
+rust  apps/figcraft/src/main.rs:591  'FigCraft control server on port {p}: {e}' -> 'NERDS Proto control server on port {p}: {e}'
+rust  apps/figcraft/src/main.rs:664  'The previous FigCraft Nightly session did not finish normally. You can report a problem fr' -> 'The previous NERDS Proto Nightly session did not finish normally. You can report a problem'
+rust  apps/figcraft/src/main.rs:666  'FigCraft Nightly could not record its session health in its private profile. You can still' -> 'NERDS Proto Nightly could not record its session health in its private profile. You can st'
+rust  apps/figcraft/src/main.rs:1012  'App menu keeps About FigCraft' -> 'App menu keeps About NERDS Proto'
+kept  apps/figcraft/src/profile_root.rs:9  pub const DISPLAY_NAME: &str = "FigCraft";
+kept  apps/figcraft/src/profile_root.rs:10  pub const STABLE_DIR_NAMES: &[&str] = &["FigCraft", "figcraft"];
+kept  apps/figcraft/src/profile_root.rs:72  roots.push(local.join("Programs").join("ArtCraft").join("FigCraft"));
+kept  apps/figcraft/src/profile_root.rs:76  roots.push(base.join("ArtCraft").join("FigCraft"));
+rust  apps/figcraft/src/projects_store.rs:149  '{}: another FigCraft window is saving it' -> '{}: another NERDS Proto window is saving it'
+rust  apps/figcraft/src/projects_store.rs:211  'another FigCraft window is saving it' -> 'another NERDS Proto window is saving it'
+kept  apps/figcraft/src/services.rs:49  const APP_ID: &str = "FigCraft";
+rust  apps/figcraft/src/services.rs:763  'FigCraft (.figcraft)' -> 'NERDS Proto (.figcraft)'
+rust  apps/figcraft/src/services.rs:948  'edit in PhotoCraft: the launcher ended with {status}' -> 'edit in NERDS Photo: the launcher ended with {status}'
+rust  apps/figcraft/src/services.rs:949  'edit in PhotoCraft: {e}' -> 'edit in NERDS Photo: {e}'
+rust  apps/figcraft/src/services.rs:954  "edit in PhotoCraft: can't start it: {e}" -> "edit in NERDS Photo: can't start it: {e}"
+rust  apps/figcraft/src/startup.rs:24  'FigCraft' -> 'NERDS Proto'
+rust  crates/agent/src/cli.rs:309  'Designs in the open FigCraft window' -> 'Designs in the open NERDS Proto window'
+rust  crates/agent/src/readonly.rs:124  "Run one of FigCraft's reading commands with JSON params: code for a layer (inspect.code {i" -> "Run one of NERDS Proto's reading commands with JSON params: code for a layer (inspect.code"
+rust  crates/agent/src/session.rs:40  'FigCraft Agent' -> 'NERDS Proto Agent'
+rust  crates/agent/src/session.rs:432  "can't serve FigCraft's tools: {e}" -> "can't serve NERDS Proto's tools: {e}"
+rust  crates/agent/src/session.rs:435  "can't serve FigCraft's tools" -> "can't serve NERDS Proto's tools"
+rust  crates/agent/src/session.rs:1144  'You are the FigCraft agent, running inside the window the user has open. \\\nThey see every ' -> 'You are the NERDS Proto agent, running inside the window the user has open. \\\nThey see eve'
+rust  crates/agent/src/skills.rs:230  "\nMeasure first, then judge. FigCraft's own checker does the measuring; you do what it cann" -> "\nMeasure first, then judge. NERDS Proto's own checker does the measuring; you do what it c"
+rust  crates/collab-net/src/cert.rs:72  'FigCraft live session' -> 'NERDS Proto live session'
+rust  crates/collab-net/src/guest.rs:213  "{} doesn't answer as a FigCraft session: {e}" -> "{} doesn't answer as a NERDS Proto session: {e}"
+rust  crates/collab-net/src/manage.rs:249  "{} doesn't answer as a FigCraft server: {e}" -> "{} doesn't answer as a NERDS Proto server: {e}"
+rust  crates/collab-net/src/web.rs:153  'this page was loaded over https, and browsers block unencrypted ws:// connections; use a w' -> 'this page was loaded over https, and browsers block unencrypted ws:// connections; use a w'
+rust  crates/color/src/cmyk.rs:27  'FigCraft naive CMYK (uncalibrated)' -> 'NERDS Proto naive CMYK (uncalibrated)'
+rust  crates/engine/src/assets/library_builtin.rs:76  '{path}: this version of FigCraft has no such built-in library' -> '{path}: this version of NERDS Proto has no such built-in library'
+rust  crates/engine/src/automation/file_access.rs:210  "the window's folders are {}, those it was given {within}; give it automation roots that ho" -> "the window's folders are {}, those it was given {within}; give it automation roots that ho"
+rust  crates/engine/src/catalog.rs:178  'Edit in PhotoCraft' -> 'Edit in NERDS Photo'
+rust  crates/engine/src/catalog.rs:304  'About FigCraft' -> 'About NERDS Proto'
+rust  crates/engine/src/cmd/comment.rs:678  '# FigCraft feedback\\n' -> '# NERDS Proto feedback\\n'
+rust  crates/engine/src/cmd/comment.rs:689  'Fix these comments in the FigCraft document. For each thread:' -> 'Fix these comments in the NERDS Proto document. For each thread:'
+rust  crates/engine/src/cmd/file.rs:89  '{path | data (base64) + name (tells the format; opens as a new unsaved document), variable' -> '{path | data (base64) + name (tells the format; opens as a new unsaved document), variable'
+rust  crates/engine/src/cmd/file/load.rs:805  'Penpot: {count} font family/families are not installed or embedded: {names}{extra}. FigCra' -> 'Penpot: {count} font family/families are not installed or embedded: {names}{extra}. NERDS '
+rust  crates/engine/src/cmd/file/save.rs:182  "{} wasn't saved: {count} of its images weren't loaded (together they pass what FigCraft re" -> "{} wasn't saved: {count} of its images weren't loaded (together they pass what NERDS Proto"
+rust  crates/engine/src/cmd/image.rs:32  'Edit in PhotoCraft' -> 'Edit in NERDS Photo'
+rust  crates/engine/src/cmd/image.rs:33  '{ids? (one layer), index? (an image fill; default its top one), path? (where to write the ' -> '{ids? (one layer), index? (an image fill; default its top one), path? (where to write the '
+rust  crates/engine/src/cmd/image.rs:493  'FigCraft image edits' -> 'NERDS Proto image edits'
+rust  crates/engine/src/cmd/image.rs:661  '{}: the layer shows this image in more than one fill and they changed, so the save waits: ' -> '{}: the layer shows this image in more than one fill and they changed, so the save waits: '
+rust  crates/engine/src/cmd/library.rs:51  "{assets? (also list each library's components, styles, variable collections and variables," -> "{assets? (also list each library's components, styles, variable collections and variables,"
+rust  crates/engine/src/cmd/projects.rs:28  'the project library is kept by the desktop app: run this in a FigCraft window or through i' -> 'the project library is kept by the desktop app: run this in a NERDS Proto window or throug'
+rust  crates/engine/src/cmd/proto.rs:21  '{id?, trigger? {type: onClick|onHover|onPress|onDrag|mouseEnter|mouseLeave|mouseDown|mouse' -> '{id?, trigger? {type: onClick|onHover|onPress|onDrag|mouseEnter|mouseLeave|mouseDown|mouse'
+rust  crates/engine/src/cmd/proto_video.rs:15  'FigCraft plays videos without sound: Mute is saved, but nothing is heard either way' -> 'NERDS Proto plays videos without sound: Mute is saved, but nothing is heard either way'
+rust  crates/engine/src/cmd/proto_video.rs:21  "{ids?, index? (a fill's position among the layer's fills, as fill.* counts it: only that v" -> "{ids?, index? (a fill's position among the layer's fills, as fill.* counts it: only that v"
+rust  crates/engine/src/cmd/variables_io.rs:21  '{collections? [ids or names; default every collection of this file, not library copies], f' -> '{collections? [ids or names; default every collection of this file, not library copies], f'
+rust  crates/engine/src/cmd/variables_io.rs:28  '{variables (the local variables JSON, as variable.export writes it: an object, JSON text o' -> '{variables (the local variables JSON, as variable.export writes it: an object, JSON text o'
+rust  crates/engine/src/cmd/variables_io.rs:366  "// Variables exported from FigCraft.\\n\\nimport 'dart:ui';\\n" -> "// Variables exported from NERDS Proto.\\n\\nimport 'dart:ui';\\n"
+rust  crates/engine/src/cmd/variables_io.rs:499  '// Variables exported from FigCraft as Uno Platform theme resources. Merge them into the a' -> '// Variables exported from NERDS Proto as Uno Platform theme resources. Merge them into th'
+rust  crates/engine/src/cmd/view.rs:754  'About FigCraft' -> 'About NERDS Proto'
+rust  crates/engine/src/dev/visual_compare.rs:215  "the capture isn't an image FigCraft can read" -> "the capture isn't an image NERDS Proto can read"
+kept  crates/engine/src/icons.rs:126  Some(store.with_file_name("FigCraft").join("Icons"))
+rust  crates/engine/src/icons.rs:394  '{library}  downloads an icon library (a pinned, checksum-verified npm archive) on a thread' -> '{library}  downloads an icon library (a pinned, checksum-verified npm archive) on a thread'
+rust  crates/engine/src/keymap/custom.rs:373  'this shortcuts file is version {v}; this version of FigCraft reads up to {FILE_VERSION}' -> 'this shortcuts file is version {v}; this version of NERDS Proto reads up to {FILE_VERSION}'
+rust  crates/engine/src/sharing/invite_links.rs:75  'Open invite links in FigCraft' -> 'Open invite links in NERDS Proto'
+rust  crates/engine/src/sharing/live/host.rs:373  "join a file on a FigCraft server first: reports go to that server's operator" -> "join a file on a NERDS Proto server first: reports go to that server's operator"
+rust  crates/format/src/compact/decode.rs:140  'a FigCraft document object' -> 'a NERDS Proto document object'
+rust  crates/format/src/fig/export/layer.rs:72  'strokes wider on one side of their path were written as filled outlines (the stroke itself' -> 'strokes wider on one side of their path were written as filled outlines (the stroke itself'
+rust  crates/format/src/fig/export/mind_map.rs:240  "mind map branches were written as their nodes' parent links: their colour, ends, dashes an" -> "mind map branches were written as their nodes' parent links: their colour, ends, dashes an"
+rust  crates/format/src/fig/map.rs:1135  'shape with text kind {} has no FigCraft outline; kept as a frame' -> 'shape with text kind {} has no NERDS Proto outline; kept as a frame'
+rust  crates/format/src/fig/map/board_items.rs:66  "code blocks in a language FigCraft doesn't highlight show as plain text" -> "code blocks in a language NERDS Proto doesn't highlight show as plain text"
+rust  crates/format/src/fig/map/board_items.rs:67  'stamps FigCraft has no stamp for import as frames with their layers' -> 'stamps NERDS Proto has no stamp for import as frames with their layers'
+rust  crates/format/src/fig/map/mind_maps.rs:398  "mind maps take FigCraft's node text sizes and branch lines" -> "mind maps take NERDS Proto's node text sizes and branch lines"
+rust  crates/format/src/lib.rs:1015  'a FigCraft document object' -> 'a NERDS Proto document object'
+rust  crates/format/src/penpot.rs:663  'FigCraft document has {} remaining structural issue(s) after Penpot import; review before ' -> 'NERDS Proto document has {} remaining structural issue(s) after Penpot import; review befo'
+rust  crates/format/src/penpot.rs:1393  'property has no FigCraft binding' -> 'property has no NERDS Proto binding'
+rust  crates/format/src/penpot.rs:1399  'property has no FigCraft binding' -> 'property has no NERDS Proto binding'
+rust  crates/format/src/penpot.rs:1438  'Linked {linked} Penpot token reference(s) to native FigCraft properties (colors, sizes, ga' -> 'Linked {linked} Penpot token reference(s) to native NERDS Proto properties (colors, sizes,'
+rust  crates/format/src/penpot.rs:2482  'Penpot themes and active set combinations are preserved as source metadata, not editable F' -> 'Penpot themes and active set combinations are preserved as source metadata, not editable N'
+rust  crates/format/src/penpot/prototype.rs:201  "Penpot interaction with event type '{}' has no FigCraft equivalent and was skipped" -> "Penpot interaction with event type '{}' has no NERDS Proto equivalent and was skipped"
+rust  crates/format/src/penpot/prototype.rs:206  "Penpot interaction with action type '{}' has no FigCraft equivalent and was skipped" -> "Penpot interaction with action type '{}' has no NERDS Proto equivalent and was skipped"
+rust  crates/format/src/penpot/prototype.rs:213  "Penpot interaction with action type '{}' has no FigCraft equivalent and was skipped" -> "Penpot interaction with action type '{}' has no NERDS Proto equivalent and was skipped"
+rust  crates/format/src/penpot/prototype.rs:307  'Imported {mapped} Penpot prototype connection(s) as working FigCraft interactions' -> 'Imported {mapped} Penpot prototype connection(s) as working NERDS Proto interactions'
+rust  crates/format/src/rest/props.rs:246  "image filters use FigCraft's approximate renderer" -> "image filters use NERDS Proto's approximate renderer"
+rust  crates/format/src/sketch.rs:127  "the file has embedded fonts FigCraft doesn't use ({}); install them to see the text as des" -> "the file has embedded fonts NERDS Proto doesn't use ({}); install them to see the text as "
+rust  crates/format/src/sketch/proto.rs:56  "export settings in formats FigCraft doesn't export (TIFF, EPS, HEIC) were skipped" -> "export settings in formats NERDS Proto doesn't export (TIFF, EPS, HEIC) were skipped"
+rust  crates/format/src/sketch/proto.rs:117  'overrides Sketch symbols locked can be changed in FigCraft' -> 'overrides Sketch symbols locked can be changed in NERDS Proto'
+rust  crates/mcp/src/backend.rs:201  'what listens at {} could not prove it is the FigCraft window that wrote the token file; no' -> 'what listens at {} could not prove it is the NERDS Proto window that wrote the token file;'
+rust  crates/mcp/src/backend.rs:209  'the FigCraft window at {} refused the sign-in: {why}' -> 'the NERDS Proto window at {} refused the sign-in: {why}'
+rust  crates/mcp/src/backend.rs:272  'the request is {} bytes, more than the {} the open FigCraft window takes from agents (requ' -> 'the request is {} bytes, more than the {} the open NERDS Proto window takes from agents (r'
+rust  crates/mcp/src/backend.rs:279  'FigCraft app at {} is not reachable: {e} (request was not sent{how})' -> 'NERDS Proto app at {} is not reachable: {e} (request was not sent{how})'
+rust  crates/mcp/src/backend.rs:285  'FigCraft control call `{method}` at {} failed: {e}; the operation may have completed. Insp' -> 'NERDS Proto control call `{method}` at {} failed: {e}; the operation may have completed. I'
+rust  crates/mcp/src/backend.rs:303  'the open FigCraft window at {}' -> 'the open NERDS Proto window at {}'
+rust  crates/mcp/src/backend.rs:305  'attached to the FigCraft app at {}' -> 'attached to the NERDS Proto app at {}'
+rust  crates/mcp/src/prompts.rs:33  'Design a {screen} screen for a mobile app in FigCraft.\\n\\n1. run_command frame.create {\\"p' -> 'Design a {screen} screen for a mobile app in NERDS Proto.\\n\\n1. run_command frame.create {'
+rust  crates/mcp/src/prompts.rs:44  'Set up the \\"{name}\\" design system in FigCraft.\\n\\n1. Variables: run_command variable.cre' -> 'Set up the \\"{name}\\" design system in NERDS Proto.\\n\\n1. Variables: run_command variable.'
+rust  crates/mcp/src/prompts.rs:56  'Design a landing page for {product} in FigCraft.\\n\\n1. create_node a frame {\\"type\\": \\"fr' -> 'Design a landing page for {product} in NERDS Proto.\\n\\n1. create_node a frame {\\"type\\": \\'
+rust  crates/mcp/src/prompts.rs:64  'Review and finish the design in this FigCraft document.\\n\\n1. Read the screen first with i' -> 'Review and finish the design in this NERDS Proto document.\\n\\n1. Read the screen first wit'
+rust  crates/mcp/src/prompts.rs:83  'Build a clickable prototype in FigCraft with these screens, in order: {screens}.\\n\\n1. If ' -> 'Build a clickable prototype in NERDS Proto with these screens, in order: {screens}.\\n\\n1. '
+rust  crates/mcp/src/prompts.rs:95  'Fix the open comment threads in this FigCraft document.\n\n1. Read them: run_command {"comma' -> 'Fix the open comment threads in this NERDS Proto document.\n\n1. Read them: run_command {"co'
+rust  crates/mcp/src/prompts.rs:112  'Watch for new feedback in this FigCraft document for {minutes} minutes.\n\n1. Start the watc' -> 'Watch for new feedback in this NERDS Proto document for {minutes} minutes.\n\n1. Start the w'
+rust  crates/mcp/src/prompts.rs:123  'Build the design selected in FigCraft in this codebase from its stated values, real assets' -> 'Build the design selected in NERDS Proto in this codebase from its stated values, real ass'
+rust  crates/mcp/src/prompts.rs:129  'Implement the design selected in FigCraft in this codebase. Destination: {destination}.\n\nP' -> 'Implement the design selected in NERDS Proto in this codebase. Destination: {destination}.'
+rust  crates/mcp/src/resources.rs:79  'Every FigCraft command with label, menu, shortcut and parameter docs.' -> 'Every NERDS Proto command with label, menu, shortcut and parameter docs.'
+rust  crates/mcp/src/server.rs:31  'FigCraft is an interface design tool: pages hold frames, \\\ngroups, shapes, text, component' -> 'NERDS Proto is an interface design tool: pages hold frames, \\\ngroups, shapes, text, compon'
+kept  crates/mcp/src/server.rs:287  "serverInfo": {"name": "figcraft", "title": "FigCraft", "version": env!("CARGO_PKG_VERSION")},
+rust  crates/mcp/src/tools.rs:172  'List FigCraft commands: id, label, menu path, shortcut, whether it is undoable, and a para' -> 'List NERDS Proto commands: id, label, menu path, shortcut, whether it is undoable, and a p'
+rust  crates/mcp/src/tools.rs:185  'Execute one FigCraft command by id with JSON params (ids and params from list_commands). M' -> 'Execute one NERDS Proto command by id with JSON params (ids and params from list_commands)'
+rust  crates/mcp/src/tools.rs:433  'Open a .figcraft or .json document (FigCraft or REST API file JSON), a .fig, .sketch or .x' -> 'Open a .figcraft or .json document (NERDS Proto or REST API file JSON), a .fig, .sketch or'
+rust  crates/mcp/src/tools.rs:504  'Wait for new comment events in the attached FigCraft app. Returns pending events immediate' -> 'Wait for new comment events in the attached NERDS Proto app. Returns pending events immedi'
+kept  crates/pdf/src/lib.rs:193  let mut meta = krilla::metadata::Metadata::new().creator("FigCraft".into()).producer("FigCraft".into());
+kept  crates/pdf/src/lib.rs:193  let mut meta = krilla::metadata::Metadata::new().creator("FigCraft".into()).producer("FigCraft".into());
+rust  crates/plugin/src/bundle.rs:163  "that isn't a FigCraft plugin bundle" -> "that isn't a NERDS Proto plugin bundle"
+rust  crates/plugin/src/manifest.rs:610  "plugin API {} isn't supported (this FigCraft runs API {API_VERSION})" -> "plugin API {} isn't supported (this NERDS Proto runs API {API_VERSION})"
+rust  crates/plugin/src/sandbox.rs:328  "it imports `{}.{}`, which FigCraft doesn't provide (plugins get no file system, network or" -> "it imports `{}.{}`, which NERDS Proto doesn't provide (plugins get no file system, network"
+rust  crates/ui-egui/src/agents.rs:28  'FigCraft' -> 'NERDS Proto'
+rust  crates/ui-egui/src/app/commands.rs:389  "PhotoCraft couldn't be started, so the image is shown in its folder: save it from any imag" -> "NERDS Photo couldn't be started, so the image is shown in its folder: save it from any ima"
+rust  crates/ui-egui/src/channel.rs:37  'FigCraft Nightly' -> 'NERDS Proto Nightly'
+rust  crates/ui-egui/src/channel.rs:37  'FigCraft' -> 'NERDS Proto'
+rust  crates/ui-egui/src/chat.rs:2066  'Sign in once in the program itself; FigCraft uses that sign-in and never sees it.' -> 'Sign in once in the program itself; NERDS Proto uses that sign-in and never sees it.'
+rust  crates/ui-egui/src/chat.rs:2106  "Paste a key and FigCraft picks a model for you. Keys stay in this app's settings, readable" -> "Paste a key and NERDS Proto picks a model for you. Keys stay in this app's settings, reada"
+rust  crates/ui-egui/src/design_paste/desktop.rs:229  'Pasted layers normally include links to their images. A Figma personal access token with f' -> 'Pasted layers normally include links to their images. A Figma personal access token with f'
+rust  crates/ui-egui/src/dialogs.rs:60  'FigCraft tried {apis}, then again with lower requirements on the power-saving GPU. Updatin' -> 'NERDS Proto tried {apis}, then again with lower requirements on the power-saving GPU. Upda'
+rust  crates/ui-egui/src/dialogs.rs:64  'WGPU_BACKEND is set and names the graphics API to use; unsetting it lets FigCraft choose.' -> 'WGPU_BACKEND is set and names the graphics API to use; unsetting it lets NERDS Proto choos'
+rust  crates/ui-egui/src/dialogs.rs:73  'Updating the graphics driver often helps. To use OpenGL only, start FigCraft from a Comman' -> 'Updating the graphics driver often helps. To use OpenGL only, start NERDS Proto from a Com'
+rust  crates/ui-egui/src/dialogs.rs:84  "FigCraft couldn't open its window: {error}" -> "NERDS Proto couldn't open its window: {error}"
+rust  crates/ui-egui/src/dialogs.rs:266  'About FigCraft' -> 'About NERDS Proto'
+rust  crates/ui-egui/src/dialogs.rs:331  'Open invite links in FigCraft' -> 'Open invite links in NERDS Proto'
+rust  crates/ui-egui/src/dialogs.rs:357  'Back to the FigCraft server' -> 'Back to the NERDS Proto server'
+rust  crates/ui-egui/src/dialogs/import_report.rs:215  "FigCraft doesn't support every feature of these files yet. The notes list what was left ou" -> "NERDS Proto doesn't support every feature of these files yet. The notes list what was left"
+rust  crates/ui-egui/src/dialogs/plugins_ui.rs:222  'FigCraft makes each request for it ({methods}), without your cookies or sign-ins, and foll' -> 'NERDS Proto makes each request for it ({methods}), without your cookies or sign-ins, and f'
+rust  crates/ui-egui/src/dialogs/plugins_ui.rs:227  'FigCraft makes each request for it ({methods}), without your cookies or sign-ins, and foll' -> 'NERDS Proto makes each request for it ({methods}), without your cookies or sign-ins, and f'
+rust  crates/ui-egui/src/dialogs/plugins_ui.rs:246  'A server address alone lets it enable any library on that server. FigCraft connects to the' -> 'A server address alone lets it enable any library on that server. NERDS Proto connects to '
+rust  crates/ui-egui/src/dialogs/plugins_ui.rs:992  'FigCraft makes each request for it, without your cookies or sign-ins, and follows no redir' -> 'NERDS Proto makes each request for it, without your cookies or sign-ins, and follows no re'
+rust  crates/ui-egui/src/dialogs/plugins_ui.rs:1000  "FigCraft connects to these servers for it, and the libraries' components, styles and varia" -> "NERDS Proto connects to these servers for it, and the libraries' components, styles and va"
+rust  crates/ui-egui/src/dialogs/plugins_ui.rs:1005  "Plugins run in FigCraft's sandbox, without files, network or clock. Install only plugins y" -> "Plugins run in NERDS Proto's sandbox, without files, network or clock. Install only plugin"
+kept  crates/ui-egui/src/framework.rs:83  let builder = Host::builder(AppInfo { id: "figcraft", name: "FigCraft", version: env!("CARGO_PKG_VERSION") });
+rust  crates/ui-egui/src/framework/canvas_paste.rs:15  'FigCraft canvas paste' -> 'NERDS Proto canvas paste'
+rust  crates/ui-egui/src/home/home_projects.rs:139  'another FigCraft window changed them after this one read them' -> 'another NERDS Proto window changed them after this one read them'
+rust  crates/ui-egui/src/home/home_projects.rs:1164  'Another FigCraft window saved your folders and favorites after this window read them.' -> 'Another NERDS Proto window saved your folders and favorites after this window read them.'
+rust  crates/ui-egui/src/home/online.rs:325  'Link copied: it opens the file in FigCraft' -> 'Link copied: it opens the file in NERDS Proto'
+rust  crates/ui-egui/src/live.rs:38  'In the browser you can join sessions the desktop app hosts and files on a FigCraft server.' -> 'In the browser you can join sessions the desktop app hosts and files on a NERDS Proto serv'
+rust  crates/ui-egui/src/live.rs:1345  'An invite link that opens FigCraft and joins' -> 'An invite link that opens NERDS Proto and joins'
+rust  crates/ui-egui/src/live.rs:1694  'Uploads this file to a FigCraft server and keeps this tab in sync with it. You get a link ' -> 'Uploads this file to a NERDS Proto server and keeps this tab in sync with it. You get a li'
+rust  crates/ui-egui/src/menus.rs:293  'Cut to FigCraft’s clipboard. This selection could not be exported as SVG.' -> 'Cut to NERDS Proto’s clipboard. This selection could not be exported as SVG.'
+rust  crates/ui-egui/src/menus.rs:889  'Edit in PhotoCraft' -> 'Edit in NERDS Photo'
+rust  crates/ui-egui/src/panels/dev_compare.rs:243  "What this changed from isn't known: it changed before FigCraft kept a copy of ready-for-de" -> "What this changed from isn't known: it changed before NERDS Proto kept a copy of ready-for"
+rust  crates/ui-egui/src/panels/proto_media.rs:98  'Videos play without sound in FigCraft: Mute is saved, but nothing is heard either way.' -> 'Videos play without sound in NERDS Proto: Mute is saved, but nothing is heard either way.'
+rust  crates/ui-egui/src/services.rs:308  "the page hosting FigCraft didn't confirm it within {n} seconds" -> "the page hosting NERDS Proto didn't confirm it within {n} seconds"
+rust  crates/ui-egui/src/services.rs:314  'the page hosting FigCraft opened another file before confirming it' -> 'the page hosting NERDS Proto opened another file before confirming it'
+rust  crates/ui-egui/src/services.rs:328  'FigCraft stopped because of an internal error.' -> 'NERDS Proto stopped because of an internal error.'
+rust  crates/ui-egui/src/toolbar.rs:576  'About FigCraft' -> 'About NERDS Proto'
+i18n  crates/ui-egui/locales/ar.toml  (30 lines)
+i18n  crates/ui-egui/locales/bn.toml  (14 lines)
+i18n  crates/ui-egui/locales/bs.toml  (27 lines)
+i18n  crates/ui-egui/locales/cs.toml  (29 lines)
+i18n  crates/ui-egui/locales/de.toml  (30 lines)
+i18n  crates/ui-egui/locales/en.toml  (35 lines)
+i18n  crates/ui-egui/locales/es-419.toml  (1 lines)
+i18n  crates/ui-egui/locales/es.toml  (30 lines)
+i18n  crates/ui-egui/locales/fi.toml  (16 lines)
+i18n  crates/ui-egui/locales/fr.toml  (30 lines)
+i18n  crates/ui-egui/locales/he.toml  (28 lines)
+i18n  crates/ui-egui/locales/hi.toml  (29 lines)
+i18n  crates/ui-egui/locales/id.toml  (30 lines)
+i18n  crates/ui-egui/locales/it.toml  (20 lines)
+i18n  crates/ui-egui/locales/ja.toml  (29 lines)
+i18n  crates/ui-egui/locales/ka.toml  (25 lines)
+i18n  crates/ui-egui/locales/ko.toml  (29 lines)
+i18n  crates/ui-egui/locales/nl.toml  (16 lines)
+i18n  crates/ui-egui/locales/pl.toml  (16 lines)
+i18n  crates/ui-egui/locales/pt-BR.toml  (30 lines)
+i18n  crates/ui-egui/locales/ru.toml  (30 lines)
+i18n  crates/ui-egui/locales/sv.toml  (38 lines)
+i18n  crates/ui-egui/locales/ta.toml  (19 lines)
+i18n  crates/ui-egui/locales/th.toml  (30 lines)
+i18n  crates/ui-egui/locales/tr.toml  (36 lines)
+i18n  crates/ui-egui/locales/vi.toml  (30 lines)
+i18n  crates/ui-egui/locales/zh-Hans.toml  (29 lines)
+i18n  crates/ui-egui/locales/zh-Hant.toml  (31 lines)
+win   packaging/windows/figcraft.wxs  (12 lines)
+win   packaging/windows/install-policy.json  (1 lines)
+win   packaging/windows/nightly-package-tests.ps1  (2 lines)
+win   packaging/windows/nightly.ps1  (2 lines)
+win   packaging/windows/package.ps1  (2 lines)
+mac   packaging/macos/Info.plist.in  (4 lines)
+mac   packaging/macos/package.sh  (4 lines)
+patch crates/ui-egui/src/theme.rs: '    let fig = painter.layout_no_wrap("Fig".into(), font.clon' -> '    let fig = painter.layout_no_wrap("NERDS".into(), font.cl'
