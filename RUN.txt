@@ -1,0 +1,3 @@
+run: https://github.com/nerds-coach/nerds-proto/actions/runs/52593512940
+commit: 0431f95247d99054104240df701ee67704a789ca
+job: macos
